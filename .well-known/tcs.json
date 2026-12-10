@@ -6,7 +6,12 @@
   "surface": "service",
   "provider": "edge",
   "category": "productivity",
-  "tags": ["productivity", "whiteboard", "diagrams", "drawing"],
+  "tags": [
+    "productivity",
+    "whiteboard",
+    "diagrams",
+    "drawing"
+  ],
   "suggestedName": "excalidraw",
   "name": {
     "ja": "Excalidraw",
@@ -20,5 +25,5 @@
     "ja": "すぐ試せる",
     "en": "Quick start"
   },
-  "iconUrl": "public/favicon.svg"
+  "iconUrl": "public/android-chrome-512x512.png"
 }
