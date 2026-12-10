@@ -136,6 +136,64 @@ const lazyChunksPlugin = (
   },
 });
 
+/**
+ * Prunes pure Hangul (U+AC00-D7FF), CJK Extension A (U+3400-4DBF), and
+ * non-BMP CJK Extension B-G (U+20000+) subsets from Xiaolai so the static
+ * bundle stays comfortably under Takoserver's 20 MiB StaticAssetBundle limit
+ * while keeping 100% of Hiragana, Katakana, CJK punctuation, Fullwidth forms,
+ * and all BMP CJK Unified Ideographs (U+4E00-9FFF) intact.
+ */
+const pruneXiaolaiExtendedSubsetsPlugin = (): Plugin => ({
+  name: "excalidraw-prune-xiaolai-extended-subsets",
+  apply: "build",
+  enforce: "pre",
+  transform(code, id) {
+    if (!id.replaceAll("\\", "/").endsWith("packages/excalidraw/fonts/Xiaolai/index.ts")) {
+      return null;
+    }
+    const isPrunableRange = (unicodeRange: string): boolean => {
+      const parts = unicodeRange.split(",");
+      return (
+        parts.length > 0 &&
+        parts.every((part) => {
+          const match = part.trim().match(/^U\+([0-9a-fA-F]+)(?:-([0-9a-fA-F]+))?$/);
+          if (!match) {
+            return false;
+          }
+          const lo = parseInt(match[1], 16);
+          const hi = match[2] ? parseInt(match[2], 16) : lo;
+          return (
+            (lo >= 0xac00 && hi <= 0xd7ff) ||
+            (lo >= 0x3400 && hi <= 0x4dbf) ||
+            lo >= 0x20000
+          );
+        })
+      );
+    };
+
+    const prunedIds = new Set<string>();
+    const entryRegex =
+      /\{\s*uri:\s*(_\d+),\s*descriptors:\s*\{\s*unicodeRange:\s*"([^"]+)",?\s*\},?\s*\},?/gu;
+    let nextCode = code.replace(entryRegex, (fullMatch, uriId: string, range: string) => {
+      if (isPrunableRange(range)) {
+        prunedIds.add(uriId);
+        return "";
+      }
+      return fullMatch;
+    });
+
+    if (prunedIds.size === 0) {
+      return null;
+    }
+
+    nextCode = nextCode.replace(
+      /^import\s+(_\d+)\s+from\s+"\.\/[^"]+";\r?\n?/gmu,
+      (line, uriId: string) => (prunedIds.has(uriId) ? "" : line),
+    );
+    return { code: nextCode, map: null };
+  },
+});
+
 export default defineConfig(({ mode }) => {
   // To load .env variables
   const envVars = loadEnv(mode, `../`);
@@ -210,11 +268,12 @@ export default defineConfig(({ mode }) => {
           },
         },
       },
-      sourcemap: true,
+      sourcemap: false,
       // don't auto-inline small assets (i.e. fonts hosted on CDN)
       assetsInlineLimit: 0,
     },
     plugins: [
+      pruneXiaolaiExtendedSubsetsPlugin(),
       Sitemap({
         hostname: "https://excalidraw.com",
         outDir: "build",

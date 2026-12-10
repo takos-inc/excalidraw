@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "excalidraw",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "productivity",
+  "tags": ["productivity", "whiteboard", "diagrams", "drawing"],
+  "suggestedName": "excalidraw",
+  "name": {
+    "ja": "Excalidraw",
+    "en": "Excalidraw"
+  },
+  "description": {
+    "ja": "手描き風の図やワイヤーフレームをブラウザで直感的に作成できるオープンソースのバーチャルホワイトボードです。PNG や SVG への書き出しに対応し、日本語 UI でも利用できます。",
+    "en": "An open-source virtual whiteboard for sketching hand-drawn diagrams and wireframes in the browser, with PNG and SVG export plus Japanese and English UI support."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "public/favicon.svg"
+}
