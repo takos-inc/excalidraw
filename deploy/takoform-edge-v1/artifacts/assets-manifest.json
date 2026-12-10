@@ -1,0 +1,1942 @@
+{
+  "files": [
+    {
+      "path": "404.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/404.html",
+      "sha256": "867384e92a241b46912414006b1121d32bfa7ce374cf2010dfd8065e06ecb38d",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "Assistant-Regular.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/Assistant-Regular.woff2",
+      "sha256": "76945f09225aae65bdbd204cb4ac40d4caa4ff67150e5074bab1a04d1b778fc3",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "Cascadia.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/Cascadia.woff2",
+      "sha256": "6d27c0474bb6c7922911f90ae811918f6be943005f1c4a6ec0e5b70a2bfddf16",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "Virgil.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/Virgil.woff2",
+      "sha256": "9976295bfe709bdea64839a4d4e9a1d436dd6eb67538399a5a0e8b8fadbcf1cf",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "android-chrome-192x192.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/android-chrome-192x192.png",
+      "sha256": "f80ad42c0c9cfd52ef853b32c2389520e94e8445b038726f6ed22f14ba6f023f",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "android-chrome-512x512.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/android-chrome-512x512.png",
+      "sha256": "204c53be452bf71232551803699dd727bdf32fa7ba2c5bcc03a35a3f8f3b4a09",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "apple-touch-icon.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/apple-touch-icon.png",
+      "sha256": "b6a6c4464319a3b1faeb310bcb8ac24061b2301ce19ddc81453675bbd461ed8f",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "assets/24BXRY42-BPnOlnzC.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/24BXRY42-BPnOlnzC.js",
+      "sha256": "f780e0a4ae4a67d2a9d3d7a5789751aac687fe5c882557bb3cbf98dfdbda480b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/4FHPYW2L-CglYPfTg.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/4FHPYW2L-CglYPfTg.js",
+      "sha256": "c22bfad9e83c0ac8d88984d013985807b184e87c5aa40ba6aa520b8db36e6b97",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/4LWW3ZNH-qkmlGiEJ.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/4LWW3ZNH-qkmlGiEJ.js",
+      "sha256": "70dbfe2bafe3c18f644267b67cae67ef9c7b49c35e3b70fc59d9ca07a4e40242",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/5THPTBWS-D57irc_4.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/5THPTBWS-D57irc_4.js",
+      "sha256": "dbcd352169ccd4878774ab0205b728ac2ea96a727960204d66d2cfe1963e4bac",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/5XYWFMKW-BMiIdsag.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/5XYWFMKW-BMiIdsag.js",
+      "sha256": "a2d44cb5a47ddfac321ea606aef4d05c1995535f934b63714cfacf064c4326a5",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/64PMEAB3-BJBv1ME5.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/64PMEAB3-BJBv1ME5.js",
+      "sha256": "972e19eafc2d63f307b50fb5654fbc9d9ae2f97ac206a602471edbf1736c6812",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/6BEWHPQE-DSZTy9Tl.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/6BEWHPQE-DSZTy9Tl.js",
+      "sha256": "e654c49567015458651ec9abc01e318f90dd50dddebc5b86aa7d32734de6dc7c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/6PIGVMFT-Bl40lG06.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/6PIGVMFT-Bl40lG06.js",
+      "sha256": "9edb9747c590de043aef8e1a87ab3ac427ce36d345f2c5d8acdbb436d207e3fe",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/75JW6PN6-whTppg4D.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/75JW6PN6-whTppg4D.js",
+      "sha256": "814a11f4adcee03ed514d7a293c08913eb57c5db90e98908fa3b1990877f7ac9",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/7WLXJQOR-CHhKreq0.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/7WLXJQOR-CHhKreq0.js",
+      "sha256": "eb6f5b42317663acb224ceafb741fbf4982370ec5e22243e4dab50e9ffb04fde",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/7XWI72E6-CZ-IY7qw.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/7XWI72E6-CZ-IY7qw.js",
+      "sha256": "f852844a728eb1312f99cd76314b9c20c691fb75e48bb00252810af01fe5d6ff",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/BGW36YJW-CePXwnkW.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/BGW36YJW-CePXwnkW.js",
+      "sha256": "1bff4cae4a60d446b06cc56c8e5f19e5de25d47aee056b6775c588c5e8aa0f6c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/CGIZI67J-B6LxcKQD.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/CGIZI67J-B6LxcKQD.js",
+      "sha256": "f1cfa76a87b0f4b3b887d2c3ba088fee3b563a1e0a570c97e7c0ab897582bef8",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/CodeMirrorEditor-DP0hcRCX.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/CodeMirrorEditor-DP0hcRCX.js",
+      "sha256": "360f64626d183c1b1fac4417e7d01f11007a8f8c25549aa28cb8d01c8b2b6067",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/DKTLEL5E-B7ILCVTH.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/DKTLEL5E-B7ILCVTH.js",
+      "sha256": "af43b0477a0117724bd19e914896cd22f9555cce308c3fb36c1f0c99ba35ca20",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/DNNCRC2E-BROclQCr.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/DNNCRC2E-BROclQCr.js",
+      "sha256": "28ef27d96aed50736e510bd570ea447548605fc9ae7f524fbc4ea56d784c2487",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/E67EBMDD-CyYXsZUq.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/E67EBMDD-CyYXsZUq.js",
+      "sha256": "668f9413e8b68d0d420c06b8e6067ea6d2011b112d2c6132bb1274cf4bc3cb6b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/EFYWJBJK-Dkg3Za4e.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/EFYWJBJK-Dkg3Za4e.js",
+      "sha256": "006e0d09d1a7d5765ad66e823d948e0d95922d15cbd207f77d257a53843edf0f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/EXE5EH6O-DGuhWDzS.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/EXE5EH6O-DGuhWDzS.js",
+      "sha256": "4b16c1c3558da7506142c501927163636b5823e9df61f60eac01146a24b313fa",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/FTXIJQGB-nrHdCfp7.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/FTXIJQGB-nrHdCfp7.js",
+      "sha256": "aab640ea69638c81e3d35b1c7d0d7e8f6aebb945ce9579d28ed7b1fd3f5c2643",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/G3MDBVQH-EkdejvdW.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/G3MDBVQH-EkdejvdW.js",
+      "sha256": "71c8c4ed83bd35f2b859c07bf986c1c7ef6176e8e3955075ec53eb76654528a9",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/G6GPDDNC-CorKoJCF.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/G6GPDDNC-CorKoJCF.js",
+      "sha256": "45dfbbfedd1622c2f68c21a2fa4f4525a8f33ee1af1584810cebdf8c97c78164",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/G76NGGFM-CWhT9DZc.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/G76NGGFM-CWhT9DZc.js",
+      "sha256": "36f03a4dd9b9b9b88637309dd77050cdb24a9adde7b7fe2008529ef920593e0b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/GH6G3TJC-BRNXzn_6.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/GH6G3TJC-BRNXzn_6.js",
+      "sha256": "de331208193abf0db0198da2798420f9299a9fe68f051e9b970b724ae4b73bb4",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/HPNUA7RO-Ch4blZ2T.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/HPNUA7RO-Ch4blZ2T.js",
+      "sha256": "a944a35585ff98221081ca24ea4a066f7051ce53bff60a792ef04061b5d49b32",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/HQRGC5D7-CDLcL66H.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/HQRGC5D7-CDLcL66H.js",
+      "sha256": "bb4b62fefbd473cc3e51a2deadf1a6cf9d600967878b64046bb7bb2c2a796e8c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/IX6Z2TVR-BWm3c4Xg.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/IX6Z2TVR-BWm3c4Xg.js",
+      "sha256": "d4ef94e3c44ac86cb9db3bb7695d1cb2bae41e41ccff7eda5098fb04dc56940f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/J77NQRCJ-CiSxrlps.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/J77NQRCJ-CiSxrlps.js",
+      "sha256": "49f95a6d05cce1ba36d368b4bc9aa851d09ecc562a96af75340ad1811093fd32",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/JAD36DTZ-BZHHT1Es.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/JAD36DTZ-BZHHT1Es.js",
+      "sha256": "5b78ee90b8952d2ead3e93c8f07abd1f2960b4e866d830c04e3d06fd34f6d9f6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/LF3NJQAX-trHNrriv.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/LF3NJQAX-trHNrriv.js",
+      "sha256": "57a30d8688ee62841023899b367f6fc36361cd853c93bc3a99308a8ae76882c6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/LRZCOFJZ-BQs3DEW5.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/LRZCOFJZ-BQs3DEW5.js",
+      "sha256": "9ba9e12a04bd716541f0cd82b8dcd798aa622c647e6affc123a3e98846634d86",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/N5NF2FGY-D0HQQDZw.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/N5NF2FGY-D0HQQDZw.js",
+      "sha256": "b355c193ed2be25d15a84058b7087aacf74d6ecae36aefc5644fff4f5ed9b363",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/N7OWWQHY-CgpWSLRO.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/N7OWWQHY-CgpWSLRO.js",
+      "sha256": "9928cfcca99b77ba90207766ddf8e0bf40478c8148fda4d127eafa0d6a3887d7",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/NT5JY5WP-CBWmpCil.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/NT5JY5WP-CBWmpCil.js",
+      "sha256": "f6a918bafd77eb86965af7a690ead0c1fc3d15ba02731318428af73d5937a7eb",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/OT7W3RNY-Cbv35BZV.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/OT7W3RNY-Cbv35BZV.js",
+      "sha256": "83a503038d3697e8de7201a7b6da3ec92142e9ba7886f8b1be1ea079e371b589",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/P67P66DB-CiZsWmc4.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/P67P66DB-CiZsWmc4.js",
+      "sha256": "3e65c97aef65ea08df43c7a3d12f4d567e2530b044b40511b76d5fd4b4352169",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/PFLLLM7K-COYUvdOc.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/PFLLLM7K-COYUvdOc.js",
+      "sha256": "99c4a725be1426f2588ec580e1f96ef4b38bc7166d6ec63da950a9fe79c75769",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/PUAMC4MJ-BpUtcP2_.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/PUAMC4MJ-BpUtcP2_.js",
+      "sha256": "de8bb545a4bc03958b0d8c48334cb9ce6f6d581886afe0da2e93b60059a1e009",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/PVFCHRLY-C6JnbUIG.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/PVFCHRLY-C6JnbUIG.js",
+      "sha256": "67566a8d0b345858257060eae9ec6f6a6bbb42115964fbf555b2fd5834000de5",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/QQW2P742-BS2LOq4h.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/QQW2P742-BS2LOq4h.js",
+      "sha256": "d632745aba6347a26b3a83a016a027782177f5240b4c18af551aa8e5035027f5",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/RVARI57O-CXmrUIiS.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/RVARI57O-CXmrUIiS.js",
+      "sha256": "8e84ed7425b99e2d7062cdc7244a85043d31eb9890271d7c1f9825d6f2e67402",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/S63OEDPG-o2quyutf.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/S63OEDPG-o2quyutf.js",
+      "sha256": "1fedae78a3607d6db4970dee04eadf5ff16bb37dd38d34cffca30dfd23d990f1",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/SG5TVYLW-BXbnL6o5.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/SG5TVYLW-BXbnL6o5.js",
+      "sha256": "fddcb5e8da0180b09430dc9f83af38c77067691d907253333650c55265ee15ae",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/UGRSUGA2-CPqRrI4r.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/UGRSUGA2-CPqRrI4r.js",
+      "sha256": "8369a277f74b260fc8573be8e7dcae315d7b31b63563ecc412860e0e4c69e2fe",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/V44WA6U7-D0Y_rvLF.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/V44WA6U7-D0Y_rvLF.js",
+      "sha256": "481866ecf8fe3d3acb8868d3b6ea6c0dd2a686edd42cd30cf1751d648cf31f40",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/V67O4WWV-B1IuTqCq.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/V67O4WWV-B1IuTqCq.js",
+      "sha256": "1eca00419acb72af2ba4880b5c6acbc8d5c2304e4e2ee371f7cbdb01898404ce",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/VBUCM3YD-Rz8pAOBn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/VBUCM3YD-Rz8pAOBn.js",
+      "sha256": "7207271042b272f76b78944972521fb80a1779698662b7c7e5664a66cf1de81a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/VINGRCPA-B8nqJFgd.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/VINGRCPA-B8nqJFgd.js",
+      "sha256": "5eb9341e8a75a6e8838d94f05c2a5788d6eee478205baf11e6f5fc9afdd3568e",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/WL6DNKX4-B2VH252f.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/WL6DNKX4-B2VH252f.js",
+      "sha256": "5d6825342d5d51e8ae465b1b7c06071d4b7e317954062c5259be5942749ca998",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/WQ63CJYP-VrDR_ocT.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/WQ63CJYP-VrDR_ocT.js",
+      "sha256": "a5cb3e2e07c9115cb3b585814803924125842e5314cef3c25d429540ad3d9bae",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/XOYAOB3S-CbVimZob.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/XOYAOB3S-CbVimZob.js",
+      "sha256": "87ecd957ee7981ca47403612d0194f3673bbd715c542d81d15594e8374487b87",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/Y5LQLG3M-qiLWques.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/Y5LQLG3M-qiLWques.js",
+      "sha256": "2e8d5fb28cf679d62f88686439c752c522a271061ceb6952bcb4ee1cec2c2136",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/YIK6JTN6-COtnOagf.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/YIK6JTN6-COtnOagf.js",
+      "sha256": "66f61a9662fb188093fafdfd599a8cf3304574e715359b5bac1b6ba91520e573",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/bug-issue-template-BID_ABWq.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/bug-issue-template-BID_ABWq.js",
+      "sha256": "54935ec06dba16329139f8c6ade84967de6cff156dbda8f1c622dae35c988e83",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/bundler-helpers-CEDABylm.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/bundler-helpers-CEDABylm.js",
+      "sha256": "b3c7a652f5b78bd85b86cf4c1effa3e6f86d8af7772f6c32756575dc8d72881c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/catalog-DR3FKAm5.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/catalog-DR3FKAm5.js",
+      "sha256": "c0d33192903f5c972d217a34cf03b900064184fdd762e37f63f051c4398c2458",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/class-B_diT-qz.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/class-B_diT-qz.js",
+      "sha256": "c8cfe1bdb495d52d0f68058d7df5a9112a63df2fd4d78c78edb7bcb7e3ad8a21",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/codemirror.chunk-CLhMQAUm.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/codemirror.chunk-CLhMQAUm.js",
+      "sha256": "6cfed29497e18df514e15b8b2368fd43b95732a01fbe71e1c39f6f8610cd94e6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/er-DCuvgpBv.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/er-DCuvgpBv.js",
+      "sha256": "deea66fa21bc68300104974593eeb741d513724c0ed0663472ed2ed3d5dd8e26",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/firebaseSDK-BRg0yXND.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/firebaseSDK-BRg0yXND.js",
+      "sha256": "3014fa42d632ac79085f5784826aad993789b77d0c201327e118895efafc5211",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/flowchart-B4SFOkKE.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/flowchart-B4SFOkKE.js",
+      "sha256": "644f894f74654c57c79b05be42d9e4aa36856cc580be6d75746d42052542f57f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/gantt-CTqRa86y.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/gantt-CTqRa86y.js",
+      "sha256": "d97c06074ab0750842770d471eb8f921a24b034b54f0c33728f07a8eb7ceaa69",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/helpers-Ks3HJHsH.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/helpers-Ks3HJHsH.js",
+      "sha256": "9eac6b50376456dad548794724eee187d38c517b31b1edb5d95a497f6869740c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/image-blob-reduce.esm-B6b2_-a4.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/image-blob-reduce.esm-B6b2_-a4.js",
+      "sha256": "6a6c82d377b938ecaeb0f4e81ba6a57792e25c2d2bced5afad69d3d25dc155c8",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/index-BOIRroNB.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/index-BOIRroNB.js",
+      "sha256": "3fd7376332cb7575c1b02569a7b7985600ea6391b3f6dbd7c268b3fd8e847d4f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/index-CbrVFD2S.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/index-CbrVFD2S.js",
+      "sha256": "e2a3ffb2e98c561a42a8c9c1f336dfdcae0f9078775857c553786bc17a1ebbef",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/index-ChGp7972.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/index-ChGp7972.js",
+      "sha256": "7c40c39e3dece4bb891e9b531507faed573341c2f386976e82497518a7de07fe",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/index-D0GWd3yt.css",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/index-D0GWd3yt.css",
+      "sha256": "7ee1fc104ec5b663d6db352e10d07772032be43468e39dae4020fb4254fe6e50",
+      "mediaType": "text/css"
+    },
+    {
+      "path": "assets/locales/ar-SA.json-BxjSDNEV.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/ar-SA.json-BxjSDNEV.js",
+      "sha256": "6544364d82346dedba733a9c621c234c4b6ba185f492f4b484f4461f433071f2",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/az-AZ.json-C_jI8zlz.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/az-AZ.json-C_jI8zlz.js",
+      "sha256": "cde7c398c8c654dd8ee8754152b0fb3bce8fbc87effb35c26b7bef99eba5a243",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/bg-BG.json-CwVSJATn.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/bg-BG.json-CwVSJATn.js",
+      "sha256": "3d0fff3e300c4fc69b5e5b44a291a00da7eccf031f10eb057b090c348829855a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/bn-BD.json-DYRm1w0r.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/bn-BD.json-DYRm1w0r.js",
+      "sha256": "8503cf6dbd6b608d4202d7a95b2c324a9ce3ed4243f081f2cf4004534c73a34b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/bn-IN.json-DYRm1w0r.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/bn-IN.json-DYRm1w0r.js",
+      "sha256": "8503cf6dbd6b608d4202d7a95b2c324a9ce3ed4243f081f2cf4004534c73a34b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/ca-ES.json-mc8XiPrV.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/ca-ES.json-mc8XiPrV.js",
+      "sha256": "bb566fabf66aaf4d836a68317ca71c3888bd42cb7f166688a1af566b4270a7a7",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/cs-CZ.json-RfatmK2v.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/cs-CZ.json-RfatmK2v.js",
+      "sha256": "83a059718e8ad0f7293ebe375867d48eda0f9af9ceffcf393991601fbeb34a8b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/da-DK.json-BTn1BwHD.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/da-DK.json-BTn1BwHD.js",
+      "sha256": "8e9d674d768edf085fe377acabe90fd191ff5bd6ebcc2373edbf90f6a9cb2ce3",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/de-CH.json-Fs9q9Bj7.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/de-CH.json-Fs9q9Bj7.js",
+      "sha256": "73e226a0a9f77624222dbe99e439610f7f963ff2314bb55b449551e184ada532",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/de-DE.json-C9DouZ0n.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/de-DE.json-C9DouZ0n.js",
+      "sha256": "42909a71fd788240e51cc3b5c4e996c9284b4936d54de2097f33e61531e4db1d",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/el-GR.json-GKfwNu7v.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/el-GR.json-GKfwNu7v.js",
+      "sha256": "d0c66d346cd72880d0532fc25fcd7050be63121bdbbf08a5522f41b370f74830",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/es-ES.json-D4VINiby.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/es-ES.json-D4VINiby.js",
+      "sha256": "18999af294758f78d2fd84ab3a05f0b27d95168c49614116d871a15a3c32cb5a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/eu-ES.json-Bws8aCv3.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/eu-ES.json-Bws8aCv3.js",
+      "sha256": "29c1ee4064df54ea9d0d57ee14967f6f376bf283ed9a7e599ad49dc082e22a35",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/fa-IR.json-L-hp_zzC.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/fa-IR.json-L-hp_zzC.js",
+      "sha256": "470e471e1a5eb3674dab8fdcaf6d46bfb39830be31444b0f59c93685a9c4f65c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/fi-FI.json-uVgLUYNz.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/fi-FI.json-uVgLUYNz.js",
+      "sha256": "e4f04af14bba51a165b0b1b65b6f240b1db080829398f79ee21a814fc77dd386",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/fr-FR.json-kSltHbKy.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/fr-FR.json-kSltHbKy.js",
+      "sha256": "feb403b8e44b140d5d3a12549ad7ff69072f1e418bee775b1da01002df16d30b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/gl-ES.json-CgTWCWmg.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/gl-ES.json-CgTWCWmg.js",
+      "sha256": "40bd592e7d332cf35ccfeab30b9d82024ef81d10f9336c51959b6bf0b29d77bc",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/he-IL.json-DRZ4aVSX.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/he-IL.json-DRZ4aVSX.js",
+      "sha256": "aeaa29947a1d1b00bc359bc78b05beaee86d48917eec9c60c2c1645868ed1f55",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/hi-IN.json-CLXixFw7.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/hi-IN.json-CLXixFw7.js",
+      "sha256": "e8a433336ba757789a754f526cbf8d10227b24400292a4253988a387889a4920",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/hu-HU.json-BSkHlTND.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/hu-HU.json-BSkHlTND.js",
+      "sha256": "8a3f09ec46fe89711933e10657ac469fd0f47ce7d5bc9a9bc0fd4efa59ed0351",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/id-ID.json-CpcbpEAA.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/id-ID.json-CpcbpEAA.js",
+      "sha256": "0c061797256fec1f4b19b56b5251e5bb8dbf7c84262db6d3094700f64ea55013",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/it-IT.json-CEij0VJI.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/it-IT.json-CEij0VJI.js",
+      "sha256": "b64f22a088b79a1e20578d75d2dc80c81bb5ccc60d762998a86ff39820a8d305",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/ja-JP.json-rd9ThufE.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/ja-JP.json-rd9ThufE.js",
+      "sha256": "1ce08f892ec79b9b4e68b6420865fa1908212f2f6c5ffe61483f3b7a06892301",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/kaa.json-74OKrjBj.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/kaa.json-74OKrjBj.js",
+      "sha256": "09c51f08bf53f5eb304ec302edabdbcc27f202b50b3b333e3186d54f873923ad",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/kab-KAB.json-D9vERwK9.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/kab-KAB.json-D9vERwK9.js",
+      "sha256": "0cb4bdb8c7de954c7c3d643965b55a7ea887167d8071e4fe5bd38db48775d95f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/kk-KZ.json-BWvvqERd.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/kk-KZ.json-BWvvqERd.js",
+      "sha256": "575484c62abeac5f08ccfae1861ba494f8528774aeac7cddc3f19e7c5a5cae50",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/km-KH.json-GKKPHqLz.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/km-KH.json-GKKPHqLz.js",
+      "sha256": "7496671efee3fa40afa941d28550d2304487b73092e1c60b1fce0fdd4992807a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/ko-KR.json-_vPPYor0.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/ko-KR.json-_vPPYor0.js",
+      "sha256": "748f2c8dc0330d5e4078ea0e746c640117108e7e7e4c37eddf55386659051418",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/ku-TR.json-C_MI3v0s.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/ku-TR.json-C_MI3v0s.js",
+      "sha256": "9eb1bb4cde7df1785de991cb16ad88f3c623e002c6b9c422da2ed08026122cfd",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/lt-LT.json-DL0LAKWh.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/lt-LT.json-DL0LAKWh.js",
+      "sha256": "3149e079da04497f4a7e582c140903ede2f4a007dc8acb32212ccb49be5b2966",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/lv-LV.json-DZyR7wNz.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/lv-LV.json-DZyR7wNz.js",
+      "sha256": "8a0b8b05704a1d6b7a210fd325ce4b716f62f6007e0b94d0cda9c5422d0d59be",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/mr-IN.json-3b5Mj3TR.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/mr-IN.json-3b5Mj3TR.js",
+      "sha256": "4e613103c59e7c8b164d2be344271c2b8c6cbfa4a1928c0d33ae2715f3eef69b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/my-MM.json-CpcSyiCE.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/my-MM.json-CpcSyiCE.js",
+      "sha256": "9b529ff3b86b66b8d59d39975cfb5250f37e30b07af7439029498301355c7859",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/nb-NO.json-D8H1cVAm.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/nb-NO.json-D8H1cVAm.js",
+      "sha256": "d82782139d4f3162c6395a45328fad725ab531de3ce80e3bd24dc6a0790f9d67",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/nl-NL.json-48ETcgOv.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/nl-NL.json-48ETcgOv.js",
+      "sha256": "a50afbe8a655c517603a703013b1110d123fc99106d10103ad12ef8401ce8855",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/nn-NO.json-DDOrJOsi.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/nn-NO.json-DDOrJOsi.js",
+      "sha256": "3d568e86a86a595b37491fe4c8f19da130cac1efc449bb692048cefa9f87863c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/oc-FR.json-iy6ANgtx.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/oc-FR.json-iy6ANgtx.js",
+      "sha256": "6e24f0bf86b0c2c63adbefd0f6dd36f4d83d7a1ab51308fd1c124751689d63d1",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/pa-IN.json-C9nGdwFZ.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/pa-IN.json-C9nGdwFZ.js",
+      "sha256": "5f87956c30ad4f907326652fee8ba5023009fb617f04e29cbd8c71625068c5ab",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/pl-PL.json-CjVwKQCJ.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/pl-PL.json-CjVwKQCJ.js",
+      "sha256": "18d3fe5d743b77f3e4d22781edcdf4ab34bcaceee8b02cb549048c39ee0e214b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/pt-BR.json-2MIVMbqi.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/pt-BR.json-2MIVMbqi.js",
+      "sha256": "f32d7ee66d790cc6ed4e1686e40fa02eaf0720a1d05af17f069c510038e02e43",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/pt-PT.json-CbO3jhWR.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/pt-PT.json-CbO3jhWR.js",
+      "sha256": "4af7ad9ca4240d95ce877e416358317cc93f271e0b3e59b65fa54843f2eedc2f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/ro-RO.json-CH5DfSEM.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/ro-RO.json-CH5DfSEM.js",
+      "sha256": "01281517ca6ab7b1196546a86278d4024d495a191d021db66429046d49a2acf8",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/ru-RU.json-CNrEJ2l3.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/ru-RU.json-CNrEJ2l3.js",
+      "sha256": "534e79101a8f125b055477b88fd5725e079e8b19f335019c15e81c7bb12f185b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/si-LK.json-CQUUdmDZ.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/si-LK.json-CQUUdmDZ.js",
+      "sha256": "f2730f62e6e4599d0e8675d57c56ba95102c6b52a844454675a50f551f68eebf",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/sk-SK.json-BrNzbbv0.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/sk-SK.json-BrNzbbv0.js",
+      "sha256": "ae0742553b1eb43d716ed0aa471fd491b825355fad9afa28f2df507403d86812",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/sl-SI.json-Dbmd2f54.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/sl-SI.json-Dbmd2f54.js",
+      "sha256": "40a0ea3ada7a27acaa4e40dee174699c48c3629450d84bc5983721dee193b44e",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/sv-SE.json-DLwPyrgy.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/sv-SE.json-DLwPyrgy.js",
+      "sha256": "7ccfbe341e2acee2c80c6a0aa0426b2b13d76e103c61893289ba17282a37f7c8",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/ta-IN.json-pc0uR0uS.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/ta-IN.json-pc0uR0uS.js",
+      "sha256": "d705eaac9258a2ecddf7da833266dfe7c70645ff1259fa3e7a279bd6446810bc",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/th-TH.json-Kq8yqzwL.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/th-TH.json-Kq8yqzwL.js",
+      "sha256": "2ccb53aae294861f440b2ed981e950c468287c6c54ccebff6fc615491fcfa6c7",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/tr-TR.json-DwiaNmV9.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/tr-TR.json-DwiaNmV9.js",
+      "sha256": "bf6d019dc7a7bc5e7222cfd4fbec911fe41e623154702b733dcddb4dab9d5cd9",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/uk-UA.json-D0ypuRoj.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/uk-UA.json-D0ypuRoj.js",
+      "sha256": "1d4abe40ec621bc12553d55a90da8c07011e2632fa3d5ffa6bf4a874cb208271",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/uz-UZ.json-BeMrJDXU.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/uz-UZ.json-BeMrJDXU.js",
+      "sha256": "a1fad6f8b2ba9ef924c1d6db4412673147682ceba1d0617aab5c72fdf098ed11",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/vi-VN.json-Cwn9MIuA.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/vi-VN.json-Cwn9MIuA.js",
+      "sha256": "8a1d131f9c14fdd4b4043c9752f6e495a1ed336026d6f6817f0c9a60f6e28ac0",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/zh-CN.json-Cv0dSfqW.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/zh-CN.json-Cv0dSfqW.js",
+      "sha256": "366914300adeed7f5ae53bdba7b0baebe52f571417d3f43a0f110ba8b48d0439",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/zh-HK.json-DCjA5VMe.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/zh-HK.json-DCjA5VMe.js",
+      "sha256": "53c4bcfdd4a43713a6a34717ff00d8457a6c96a102bb3d9ef0accb1417f871ff",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/locales/zh-TW.json-CtwZwi-g.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/locales/zh-TW.json-CtwZwi-g.js",
+      "sha256": "4c4a9386a0f06adf1034c0f5dbe723c2b5ee51de28462fc7d2e3af3adf3cffd6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/mermaid-chunks-BXv6d-QU.json",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/mermaid-chunks-BXv6d-QU.json",
+      "sha256": "42cdb8c11fae67c1cf667f61e66611f2f8a6f88e349845f630a6a03d0353c797",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "assets/minimap-controller.chunk-BmYNQlh9.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/minimap-controller.chunk-BmYNQlh9.js",
+      "sha256": "33b643d4139459fae21e7cd3f3df54e61b7c3b238ee73553cfd57f1104535463",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/minimap-shared.chunk-D3Cv7zuC.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/minimap-shared.chunk-D3Cv7zuC.js",
+      "sha256": "d8f1296e20fc943b35bf95212ef725e7179aef803bbcce4df9617006e78d62a6",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/minimap-worker.chunk-BUdIp4uB.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/minimap-worker.chunk-BUdIp4uB.js",
+      "sha256": "cee7a409761164bbefbf3e1e0f01c423980843aa2b829f5b0e1f137ab88e9760",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/pica-yI9B0a0G.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/pica-yI9B0a0G.js",
+      "sha256": "57fa27a6a26226c7e3c2971db088c0d865a7ba6cb8673ce0a1f26c177cc807c8",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/qrcode.chunk-DRz-_p9I.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/qrcode.chunk-DRz-_p9I.js",
+      "sha256": "317cd4c1f2ca781d173c10a8f25479d3d12fa739a1b97427f683a2f721a7d580",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/quadrant-DnPMUL0H.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/quadrant-DnPMUL0H.js",
+      "sha256": "e6db893ea19eae4ddb4c76957d888177457dfdfe2e6c8dcfb6b4c1138c5c8606",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/random-username.esm-B0wwPlc7.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/random-username.esm-B0wwPlc7.js",
+      "sha256": "166e4ab3b78e07cbb426d89a47e20da25322f73bb6920f22c9d71e6be94439e0",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/roundRect-0PYZxl1G.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/roundRect-0PYZxl1G.js",
+      "sha256": "d5e087af09eefb520a487dc3d01baec610093491531d0c19e71df908301ec444",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/sequence-oUJJlOpz.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/sequence-oUJJlOpz.js",
+      "sha256": "3166418de1e9afb6fa4e08fbc3f263d321829b079413ad40c9508d84a02b7697",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/state-BRUwGdfx.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/state-BRUwGdfx.js",
+      "sha256": "1aa19cec24380d415219b03ac14e434f2a1b7e857a319329e40275f9b9232f97",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/subset-shared.chunk-DZA3yI_a.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/subset-shared.chunk-DZA3yI_a.js",
+      "sha256": "29edf5b6616469263502ea0986bf5542de99e78d99b0b8695540c67733e391d2",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/subset-worker.chunk-aOly5Xl_.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/subset-worker.chunk-aOly5Xl_.js",
+      "sha256": "44f320f226a4c228f73fd7281140883b62779c0f617dd1a1872132809b13a4f4",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/timeline-DOzMJw5S.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/timeline-DOzMJw5S.js",
+      "sha256": "309a19577d2d5655eb7dfc2b241e66a03b0fa68d808e7b66eaa9ff2e48f57cbf",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/transformToExcalidrawSkeleton-C9Xlphgy.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/transformToExcalidrawSkeleton-C9Xlphgy.js",
+      "sha256": "38c114432e500259c7fc1d927a26225d5eb1c0e0f831082f80f270283b523f62",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/workbox-window.prod.es5-B9K5rw8f.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/assets/workbox-window.prod.es5-B9K5rw8f.js",
+      "sha256": "9a3611574014578c297dc9f141ce5f47c5b83d44814bbcfd65a06151517874f4",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "favicon-16x16.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/favicon-16x16.png",
+      "sha256": "731beb4ef3372a317541678862ea17c42fafab9764fcb4c73099504008fa0b4f",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "favicon-32x32.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/favicon-32x32.png",
+      "sha256": "1c2e746dd98c8d3ee9b8d6aa1fe724f9d5452234a7c553e570145ca72062af12",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "favicon.ico",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/favicon.ico",
+      "sha256": "17bedebdf21bd5d0770d916c92f1bdc471166fde27f20986e3d1ceca97070a5f",
+      "mediaType": "image/x-icon"
+    },
+    {
+      "path": "favicon.svg",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/favicon.svg",
+      "sha256": "ff042440a415c5e3f0b3c77dfbf2a367906e38cbabdd5b2270e6e01ff4f8a97f",
+      "mediaType": "image/svg+xml"
+    },
+    {
+      "path": "fonts/CascadiaCode/CascadiaCode-Regular.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/CascadiaCode/CascadiaCode-Regular.woff2",
+      "sha256": "5bce041e0fcce617e35efbc335b1372d27a84acb65fb464c65ff80ab3424a885",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/ComicShanns/ComicShanns-Regular-279a7b317d12eb88de06167bd672b4b4.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/ComicShanns/ComicShanns-Regular-279a7b317d12eb88de06167bd672b4b4.woff2",
+      "sha256": "fa930fceb529a4b51ba3055d590302722c27704f6a6357495873950136b1e2ea",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/ComicShanns/ComicShanns-Regular-6e066e8de2ac57ea9283adb9c24d7f0c.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/ComicShanns/ComicShanns-Regular-6e066e8de2ac57ea9283adb9c24d7f0c.woff2",
+      "sha256": "782f24081b810b8de9f04da055007ce4f1445c18abbf096c831f8888d65935c1",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/ComicShanns/ComicShanns-Regular-dc6a8806fa96795d7b3be5026f989a17.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/ComicShanns/ComicShanns-Regular-dc6a8806fa96795d7b3be5026f989a17.woff2",
+      "sha256": "61c376d32e1773588f6163599aed24fe0387b5a5cb622bd200455f20c2b36a87",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/ComicShanns/ComicShanns-Regular-fcb0fc02dcbee4c9846b3e2508668039.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/ComicShanns/ComicShanns-Regular-fcb0fc02dcbee4c9846b3e2508668039.woff2",
+      "sha256": "ee641c2e35730c3e6e3826855f1b6cc3b343a017c3e216e4e4a2e47010c53ad1",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Excalifont/Excalifont-Regular-349fac6ca4700ffec595a7150a0d1e1d.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Excalifont/Excalifont-Regular-349fac6ca4700ffec595a7150a0d1e1d.woff2",
+      "sha256": "a0637cff365c7344d2f7a15905a1f74dceaf56b5ac2ff913d150358bed6921f0",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Excalifont/Excalifont-Regular-3f2c5db56cc93c5a6873b1361d730c16.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Excalifont/Excalifont-Regular-3f2c5db56cc93c5a6873b1361d730c16.woff2",
+      "sha256": "18ea9be1dd6b5a67b057f44eba8e34cb290f88308c272bcf35c79c1a220d0d7b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Excalifont/Excalifont-Regular-41b173a47b57366892116a575a43e2b6.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Excalifont/Excalifont-Regular-41b173a47b57366892116a575a43e2b6.woff2",
+      "sha256": "c96649a5f96e2faa9143ee94e5b590b5afb08092f8d67c67f09cef332d66e4a7",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Excalifont/Excalifont-Regular-623ccf21b21ef6b3a0d87738f77eb071.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Excalifont/Excalifont-Regular-623ccf21b21ef6b3a0d87738f77eb071.woff2",
+      "sha256": "b004007be100261e58188cf8a0f7e850e997702f35d57110915995cd880e49f1",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Excalifont/Excalifont-Regular-a88b72a24fb54c9f94e3b5fdaa7481c9.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Excalifont/Excalifont-Regular-a88b72a24fb54c9f94e3b5fdaa7481c9.woff2",
+      "sha256": "e4423b318e11432aff2e6e865e300b7ca270f92321a3f56632268fede01c1b48",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Excalifont/Excalifont-Regular-b9dcf9d2e50a1eaf42fc664b50a3fd0d.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Excalifont/Excalifont-Regular-b9dcf9d2e50a1eaf42fc664b50a3fd0d.woff2",
+      "sha256": "b424d16da4398be3e9852857a54ff70e043c8e2ec5c4444dbf7f88d7469b9859",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Excalifont/Excalifont-Regular-be310b9bcd4f1a43f571c46df7809174.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Excalifont/Excalifont-Regular-be310b9bcd4f1a43f571c46df7809174.woff2",
+      "sha256": "4fb8ad69be9aeac5664d99e5aa3a68a27ea40c98943b80387f7cd55c034fcc93",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/LiberationSans/LiberationSans-Regular.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/LiberationSans/LiberationSans-Regular.woff2",
+      "sha256": "006a2b28cbbeeaec937d1b367d0949f5f48ef4b2e7b4e1d8dc7a799d2d639be8",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Lilita/Lilita-Regular-i7dPIFZ9Zz-WBtRtedDbYE98RXi4EwSsbg.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Lilita/Lilita-Regular-i7dPIFZ9Zz-WBtRtedDbYE98RXi4EwSsbg.woff2",
+      "sha256": "2b6568c7a0f16300bc6c8d292bd426c361fcdb40699c2cbfab2bd3e9e6993dea",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Lilita/Lilita-Regular-i7dPIFZ9Zz-WBtRtedDbYEF8RXi4EwQ.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Lilita/Lilita-Regular-i7dPIFZ9Zz-WBtRtedDbYEF8RXi4EwQ.woff2",
+      "sha256": "8d6cd0f298738a92ca9bf6e13f54a9191afd06ce04ea00ebbf24499c017191b7",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTA3j6zbXWjgevT5.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTA3j6zbXWjgevT5.woff2",
+      "sha256": "e512f2d7c9fe062b1acf8f6ea64d4bfd89a77d26728150977627e445c7b6e937",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTQ3j6zbXWjgeg.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTQ3j6zbXWjgeg.woff2",
+      "sha256": "6d1626aac658786e37e78e0adce3ffffddbd75abc923d72e45a7168bd80053da",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTk3j6zbXWjgevT5.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTk3j6zbXWjgevT5.woff2",
+      "sha256": "3e7f76fcc8798b8bba4d6bcc06bdb0d788f6e89706c1d6e64ac81d65ca683c14",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTo3j6zbXWjgevT5.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTo3j6zbXWjgevT5.woff2",
+      "sha256": "7928f47b21192cb6fdb2f46b71a474a3bd2fd608945c5ad7d7ed6bde8b0ae24c",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTs3j6zbXWjgevT5.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Nunito/Nunito-Regular-XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTs3j6zbXWjgevT5.woff2",
+      "sha256": "5117398298dd0dba3c95a406ff12fbeb88289fa4e913e3a5cf482cafe7f7071a",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Virgil/Virgil-Regular.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Virgil/Virgil-Regular.woff2",
+      "sha256": "2279cf7daf1c42a3a53b2c1437ad72f0050efb67ac263e0245f67612fd766714",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-019d66dcad46dc156b162d267f981c20.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-019d66dcad46dc156b162d267f981c20.woff2",
+      "sha256": "7404ad8086cf238269c6f6aa3ecb754dac903c7b28be88d1f683b9eab7c463e6",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-06c77b8c66e51ed6c63ccb502dd8b8af.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-06c77b8c66e51ed6c63ccb502dd8b8af.woff2",
+      "sha256": "cc2e553954218cc43f5f6f7cf54136d4d0a4317b88d670ae1940797545bdec61",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-08e0dc436ad0ad61ba5558db0674d762.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-08e0dc436ad0ad61ba5558db0674d762.woff2",
+      "sha256": "101960c709c4a146a181f002808861249fe13ede28fc2d9cff24175715191abc",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-093b9ef39a46ceae95a1df18a0a3a326.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-093b9ef39a46ceae95a1df18a0a3a326.woff2",
+      "sha256": "819bbcac2468e1b44363442bca0a7a894883c32ce5cf9b28f707d94304a8a3ed",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-09850c4077f3fffe707905872e0e2460.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-09850c4077f3fffe707905872e0e2460.woff2",
+      "sha256": "4cd090f380a82950208e5ff0b83b63f82d9a998881dfa12a8b8a8e6c7fd298bf",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-0986d134c05864f5025962eef9f994a0.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-0986d134c05864f5025962eef9f994a0.woff2",
+      "sha256": "76cdc801e75369e01fe0907f0e603a699dccf1fa0d880a717b8dceb0c8751806",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-0b5d723fdc4e249c140f0909e87d03b4.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-0b5d723fdc4e249c140f0909e87d03b4.woff2",
+      "sha256": "4a5ab634a6839e983344645d82d31d85a1786fd4e81d344f8544181158a86c45",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-0f626226ba1272e832aea87bafd9720e.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-0f626226ba1272e832aea87bafd9720e.woff2",
+      "sha256": "c261de5643a0b6fdfeb3fa6c43548dc6270f19756532c2953a4c8f74a1bb670d",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-0fa55a080fcd0f9dc2e0b0058b793df8.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-0fa55a080fcd0f9dc2e0b0058b793df8.woff2",
+      "sha256": "a3531eb15218eca282196405dca5e502a0b0ce14d82824ee5c3104e241f12c56",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-0facdf1ea213ba40261022f5d5ed4493.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-0facdf1ea213ba40261022f5d5ed4493.woff2",
+      "sha256": "4692019d3f011ff2b8c012ef4d5bcb9d649259bb3e68b8d5eded06fd5f6948ff",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-112c051027b2d766c19a519f6ee1f4f7.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-112c051027b2d766c19a519f6ee1f4f7.woff2",
+      "sha256": "64d5521ca4b191e41422c2a1e775aae43a831a720a96c64b42d70a2229e1bec7",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-13ae07ed2e272d26d59bc0691cd7117a.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-13ae07ed2e272d26d59bc0691cd7117a.woff2",
+      "sha256": "4f0db89e7086b5eef3a83dc41d81ee3d46f9d7ae761e150e5689684e95ceb022",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-13d2887ec8ee73c43acdabc52a05af7b.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-13d2887ec8ee73c43acdabc52a05af7b.woff2",
+      "sha256": "b8a3f1ac2323db2a1ef228f021be3d13b1190ed7c1f4af6b0d50d0c4d454adbc",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-145aa02cdd91946e67dc934e1acffe75.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-145aa02cdd91946e67dc934e1acffe75.woff2",
+      "sha256": "96f696dd01f2534ceca68a6c9795f927c7c1dd276f7e97069cc7d76d85c9156c",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-15dc6d811c9cd078f9086a740d5a1038.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-15dc6d811c9cd078f9086a740d5a1038.woff2",
+      "sha256": "b62e88759e83e6898a7c7588f8587d064aba185b9e6b9b79c15c22c7b195225f",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-1e6fd68f1f3902ce48ce8c69df385622.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-1e6fd68f1f3902ce48ce8c69df385622.woff2",
+      "sha256": "7a1db91b8de7dee60467eafa390af5aa6e8ad313e6b6fb62c31e7a03ea26f385",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-1ee544f0f1dac422545c505baa788992.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-1ee544f0f1dac422545c505baa788992.woff2",
+      "sha256": "4c478c0638b0ede25838805d6f99badcc57fbf022e44562c9194c0c75118f1c1",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-1fdc0c67ed57263a80fd108c1f6ccf24.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-1fdc0c67ed57263a80fd108c1f6ccf24.woff2",
+      "sha256": "cdc443c022e8300966f91ec8b3185953579979dd5bffbcc66b498fe6b71e6c39",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-20cc1bbf50e7efb442756cb605672c1f.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-20cc1bbf50e7efb442756cb605672c1f.woff2",
+      "sha256": "27dce6f37362f4ad1495da86e9aa9ec808237d41d69d3f2f13d54ccbfe504c83",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-21430ee05a1248901da8d0de08744d47.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-21430ee05a1248901da8d0de08744d47.woff2",
+      "sha256": "d7d7130ac4a5ce5cf5f0a01f408267133cde16ef2966dfb35a9fc5a37f762cf8",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-23f228f3999c01983860012330e4be08.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-23f228f3999c01983860012330e4be08.woff2",
+      "sha256": "20a7232989878afcad6de84b68872facaf96fb85c6827f0457d532c1cbf6bbcc",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-24476a126f129212beb33f66853ea151.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-24476a126f129212beb33f66853ea151.woff2",
+      "sha256": "c0c147e916a32a86306f2f9864982d87fdf41b6a0c3d1ed77c2aabd2ed772a94",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-29cec36cd205b211da97acabaa62f055.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-29cec36cd205b211da97acabaa62f055.woff2",
+      "sha256": "9ab470df6c456a0a376521f52fc8a857849ad15c640b6c8fae020fbdeb0cde0b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-2adbc89c11e65905393d3dfc468b9d5b.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-2adbc89c11e65905393d3dfc468b9d5b.woff2",
+      "sha256": "896a9145f32c6db6eb6ccdff9986859f08e349f505628dd9eeff2139def675cc",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-2b7441d46298788ac94e610ffcc709b6.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-2b7441d46298788ac94e610ffcc709b6.woff2",
+      "sha256": "d0493edd4b70aab6e7c4d78be1d5976d2fb0113c486f20bc2114d8d0f8256f5d",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-2b77e8ebfb2367ab2662396a60e7d320.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-2b77e8ebfb2367ab2662396a60e7d320.woff2",
+      "sha256": "6cba567589067e182dd06054fa24e52ce5e8ac8d07278861125e3b6f6d2d2a31",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-33432927cd87d40cfe393c7482bf221f.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-33432927cd87d40cfe393c7482bf221f.woff2",
+      "sha256": "9b2a6cb479d1b3d2966a5beb93ba63f30d6b05e83c2985b3f9aab447d802a4b5",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-353f33792a8f60dc69323ddf635a269e.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-353f33792a8f60dc69323ddf635a269e.woff2",
+      "sha256": "aee4567e54a8428067774cbcc9ca8faf2d9bbb10d0a780a374c950d286e1d8d3",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-36925dfe329a45086cbb7fc5c20d45ac.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-36925dfe329a45086cbb7fc5c20d45ac.woff2",
+      "sha256": "542fd6f0fb2eabcd2cfd79b0cecafb376691aa74afcfbf718c8d26160d0cd9ab",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-3717077e38f98d89eae729b6c14e56dc.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-3717077e38f98d89eae729b6c14e56dc.woff2",
+      "sha256": "34718d3ab2e153ea66994f9b20475c76bcbe61c73dcef6b7d4096f0eec2eef6b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-3756e81d3e149cf6099163ee79944fec.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-3756e81d3e149cf6099163ee79944fec.woff2",
+      "sha256": "9db5961935f12cad41726aa81c08c9783b6c71ecaaf7dfea1e4b8f5768defb4d",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-3c9de2ae0ea4bc91a510942dfa4be8d2.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-3c9de2ae0ea4bc91a510942dfa4be8d2.woff2",
+      "sha256": "9c4e535e741d6a13ec36bb2909058db1321919cb14561e661c62be8f0ffda7f9",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-3cc70dbb64df5b21f1326cc24dee2195.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-3cc70dbb64df5b21f1326cc24dee2195.woff2",
+      "sha256": "71a3287e8998e47016b5159ae03f636939516b4f5b251ee71f0c5a5212e4df6b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-450da755d5bcb70906e1295e559b9602.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-450da755d5bcb70906e1295e559b9602.woff2",
+      "sha256": "e07fdcb886eb2f90a49b22e3d369eb1f480fdef7c509249d0437ba95af3aedc6",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-4806e761d750087c2d734fc64596eaff.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-4806e761d750087c2d734fc64596eaff.woff2",
+      "sha256": "29aa32e6f5a6f5cee931aed56aaedb8d974b2913c71591c605ce5729842497ba",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-4a0fdb40036e87b40aa08dd30584cb85.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-4a0fdb40036e87b40aa08dd30584cb85.woff2",
+      "sha256": "9be1f8a2fd341f5058d483304063535b6ac5be04294846c89a0a946f7fb33f9d",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-4aca6a43e59aceee2166b0c7e4e85ef1.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-4aca6a43e59aceee2166b0c7e4e85ef1.woff2",
+      "sha256": "cdf1f8c3ff1154762aa390d8babe5ee12450d7ad5cdc3a0b8e58a66dcb75b8ea",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-4bfaa8ffa64c5ee560aa2daba7c9cbd3.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-4bfaa8ffa64c5ee560aa2daba7c9cbd3.woff2",
+      "sha256": "0405baa428ee4175650f5ea85196d2e2950c3749da32c902f94381ee69b3b72c",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-4dc6d5f188d5c96d44815cd1e81aa885.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-4dc6d5f188d5c96d44815cd1e81aa885.woff2",
+      "sha256": "a206f427ff843dbdeaddc1509a92d7b69faebc24871c3138d94baf9b1922b335",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-4ddc14ed3eb0c3e46364317dfc0144a3.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-4ddc14ed3eb0c3e46364317dfc0144a3.woff2",
+      "sha256": "033809b0d9848a6161681c8e9c5e7ee2bf10e0b639feb800eba43f87dd32a5c2",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-4f50e5136e136527280bc902c5817561.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-4f50e5136e136527280bc902c5817561.woff2",
+      "sha256": "59f4770cf5df29b54036ca5f42e6eafdd70d2dd28acbdcea6e8275c30d2208f0",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-51502f1206be09c565f1547c406e9558.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-51502f1206be09c565f1547c406e9558.woff2",
+      "sha256": "27f0dd9bee1139710abf7ab0f51c0e37df058bef7f2e41a5f8f919dc0ce54fa7",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-5330a2119a716e4e7224ed108b085dac.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-5330a2119a716e4e7224ed108b085dac.woff2",
+      "sha256": "c3d926f24f41fa042951f940854f7094b394929ba2b393c1ad0f69b8ac1e18d7",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-543fa46ace099a7099dad69123399400.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-543fa46ace099a7099dad69123399400.woff2",
+      "sha256": "dc52bcf986f21c5ecf4f95614edc3fb086008bc4589a606a5545d7be83c6aae7",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-54acdfc2166ad7fcbd074f75fd4a56ba.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-54acdfc2166ad7fcbd074f75fd4a56ba.woff2",
+      "sha256": "7c5ee14e16e509b359baef1bc7aed848475cf6286bd449a56e9afaaa0b5d8c5d",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-5572b3513ba8df57a3d5d7303ee6b11b.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-5572b3513ba8df57a3d5d7303ee6b11b.woff2",
+      "sha256": "3faaa516fc74d539ca46940b392648c9e3cc4c031e9ad52242aa8b54f7d9e2f8",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-56467a5c8840c4d23a60b2f935114848.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-56467a5c8840c4d23a60b2f935114848.woff2",
+      "sha256": "0535fd40943797bebaab03292f269eeb09b9844e28ee0a9b20bafcfe6d6f253c",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-56a32a7689abd0326e57c10c6c069bb4.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-56a32a7689abd0326e57c10c6c069bb4.woff2",
+      "sha256": "0861a51a85640834a936afe816dc9262712a3b5fceb9d268c3ef013131b7f1c9",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-57862b464a55b18c7bf234ce22907d73.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-57862b464a55b18c7bf234ce22907d73.woff2",
+      "sha256": "2ab06e5e9dc995faad6240b1b1f6edee7e8865ecfd24aa041dad0bf71aab94f9",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-58fd02350d0bc52cf1ca3bb32ce9766e.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-58fd02350d0bc52cf1ca3bb32ce9766e.woff2",
+      "sha256": "3f843a854c82af7042965ae7f00b6f8698a05e87bbce715cbe087a3ec47899ff",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-5935a5775af3d5c6307ac667bd9ae74e.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-5935a5775af3d5c6307ac667bd9ae74e.woff2",
+      "sha256": "c54f2d93aa1b89e19903c4abc3008742613dcc52b45055a058ec13de99d3a91f",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-59e9ff77b0efaf684bc09274fb6908c9.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-59e9ff77b0efaf684bc09274fb6908c9.woff2",
+      "sha256": "57426b72fb5d6a406df24e2b60c9b3f8d09c095aade40ae55c23972e5b7d9e1c",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-5a1ce3117cfe90c48e8fb4a9a00f694d.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-5a1ce3117cfe90c48e8fb4a9a00f694d.woff2",
+      "sha256": "164d468fbdee79c04b3898c7e62959de3ff43729c407ba60f0f8f27974352292",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-5a7fac4b8b23a6e4e5ba0c9bf1756c91.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-5a7fac4b8b23a6e4e5ba0c9bf1756c91.woff2",
+      "sha256": "2802ab8038ff5266fe6303d79665f0b6cf370361aa67b22639e10e1f4634726b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-5b0ed6971aaab9c8ad563230bd5471a7.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-5b0ed6971aaab9c8ad563230bd5471a7.woff2",
+      "sha256": "ec7e47923ed16e54d1a25bf22ad0638846be78be6e8f46009649d9cf7727e58b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-5d2898fbc097a7e24c6f38d80587621e.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-5d2898fbc097a7e24c6f38d80587621e.woff2",
+      "sha256": "9473d9ba649a6a614fb877bc6051590cb19da98e54ef6104d25f31f1ff52ed55",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-603aefd23e350ba7eb124273e3c9bcf1.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-603aefd23e350ba7eb124273e3c9bcf1.woff2",
+      "sha256": "cdd0e13364c932bb3cb2c9ae58369716ce47c8d55cbabe86585bf742e710fb5e",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-60a3089806700d379f11827ee9843b6b.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-60a3089806700d379f11827ee9843b6b.woff2",
+      "sha256": "d964d94147e46e90fd06f0e271a19aacde808acfffb23e66b896be7fcb359544",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-60a41c7e1c68f22424e6d22df544bc82.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-60a41c7e1c68f22424e6d22df544bc82.woff2",
+      "sha256": "0534b52a8dbb84d43b13773bba5cd15bb6d256aa4fb96c58a435ebe391904f66",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-642b26e2e5f5fb780b51b593dbc8c851.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-642b26e2e5f5fb780b51b593dbc8c851.woff2",
+      "sha256": "961bf60030e7c8b4f5395cd8b748c6979d967b7629e6c582d68e5c11b5d2dfc8",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-66493ba5a8367f2928812f446f47b56a.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-66493ba5a8367f2928812f446f47b56a.woff2",
+      "sha256": "3b759c89aca9110eddc48220362b6e1113bf8e390f40ddeaccade9bec603028e",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-670ba603758d94268e8606f240a42e12.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-670ba603758d94268e8606f240a42e12.woff2",
+      "sha256": "1c0d75c27b530030e64e77d99967230f71d4ea9db40ecdc2e10a6f1eaf1f150d",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-671a2c20b1eb9e4ef8a192833940e319.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-671a2c20b1eb9e4ef8a192833940e319.woff2",
+      "sha256": "3dd77c6fa69a4f80de93433e2868e457b7d04d68662d8d042e6348e7b6ffaf15",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-684d65f1793cac449dde5d59cb3c47fb.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-684d65f1793cac449dde5d59cb3c47fb.woff2",
+      "sha256": "079d03e554628ed20a18018875b1bb5681ae892dd56604074969619ebd9f36f2",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-6f3256af8454371776bc46670d33cc65.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-6f3256af8454371776bc46670d33cc65.woff2",
+      "sha256": "4d1cd583547d080c6b94552d1473685c60e6a96340c74a659616e16cdde6bbae",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-70e811fd7994e61f408c923de6ddd078.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-70e811fd7994e61f408c923de6ddd078.woff2",
+      "sha256": "e6818bb44f7d47d16cd8935ed9f5b29b8f10ac0e80043f85957b80501f85bcd9",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-72252d73220fa3cd856677888cee1635.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-72252d73220fa3cd856677888cee1635.woff2",
+      "sha256": "1e34a49b238d61c6a723e79c2957f309687bcca89eeaebe99221883f302b80a2",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-726303e0774b4e678bff8c2deb6ca603.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-726303e0774b4e678bff8c2deb6ca603.woff2",
+      "sha256": "1ad344f682254b66d56187f673f817fe1ac8117d59cb26614796ebba9f2494aa",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-733171b4ffcd17ea1fe1c0ba627173bf.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-733171b4ffcd17ea1fe1c0ba627173bf.woff2",
+      "sha256": "af32f1c4a193d9866655c866d4067b190b121fdc538b380cd45e99f172b4355b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-739bc1a567439c7cffcd1614644593d2.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-739bc1a567439c7cffcd1614644593d2.woff2",
+      "sha256": "9bbdcb718fa1010f13c0a6058cca89d75774371e766eb1edf319ac25dc057f0b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-74e2263a91439c25b91d5132ce9f4d62.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-74e2263a91439c25b91d5132ce9f4d62.woff2",
+      "sha256": "322645e0e2737aed64e43e45e97276930f67ce5aa1bfe845eb6090b27b0acc29",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-761d05e3cd968cf574166867998ef06a.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-761d05e3cd968cf574166867998ef06a.woff2",
+      "sha256": "5da4dd830dbcb73f6228469f49b12a1cc3db1edf00e5875e3f530ba62c907538",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-7718fe60986d8b42b1be9c5ace5ccf25.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-7718fe60986d8b42b1be9c5ace5ccf25.woff2",
+      "sha256": "ed029431ebadd93a1ffae89347ced2b6835ed92703613d10f3dcd3d37c3ce19b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-774d4f764a1299da5d28ec2f2ffe0d69.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-774d4f764a1299da5d28ec2f2ffe0d69.woff2",
+      "sha256": "6238cf7ea6f5e88177688f281f55c8d427f0110ca56a0786d8577ab748fb5f8e",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-79d494361ae093b69e74ee9dbe65bfd4.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-79d494361ae093b69e74ee9dbe65bfd4.woff2",
+      "sha256": "6f78f52b32b85a686bae2602b6f4bd9197e508140a87c23eb38ced0fa501808e",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-79f007c1c6d07557120982951ea67998.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-79f007c1c6d07557120982951ea67998.woff2",
+      "sha256": "ecd5160dfe937d1e8271e2c7efe45569c2d3f53c94f5d7acaf600434c758a423",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-7a07ddc0f0c0f5f4a9bad6ee3dda66b5.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-7a07ddc0f0c0f5f4a9bad6ee3dda66b5.woff2",
+      "sha256": "e1443444d7865b4650e51da424a02e2b58a75ce1d3b5d125b9d4424c0cc5cff7",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-7ab2bed91166a9dca83a5ebfbe2a7f38.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-7ab2bed91166a9dca83a5ebfbe2a7f38.woff2",
+      "sha256": "3d692c33792626f84eaf48e73fb2c9dfd237ffd3a5b8a882d0f1e4a7301949c7",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-7ccce86603f80a099ddb0cb21d4ae3e3.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-7ccce86603f80a099ddb0cb21d4ae3e3.woff2",
+      "sha256": "ba4c2f8e126245571624eb841623e3a13a394fba39fc215c60786e786d4e4f35",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-7eb9fffd1aa890d07d0f88cc82e6cfe4.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-7eb9fffd1aa890d07d0f88cc82e6cfe4.woff2",
+      "sha256": "ccf132ae51caa20dd14896b26c829b3e45f676d933bcf91f8068bf658a4f2860",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-87599f94b6cc129d505b375798d0d751.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-87599f94b6cc129d505b375798d0d751.woff2",
+      "sha256": "3cb8e87a420ef7412eac2b1e7acd90557e3133f5926ab23b307cdd35d3293f7c",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-8c2f33cee3993174f7e87c28e4bf42ee.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-8c2f33cee3993174f7e87c28e4bf42ee.woff2",
+      "sha256": "6b01fcbbd25e0588b009efee8aa02c56315c13b071e42f27b3a1b9ded83b9f4b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-8d3bcabb847b56243b16afe62adaaf21.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-8d3bcabb847b56243b16afe62adaaf21.woff2",
+      "sha256": "5a27b08a7634da4e22ef40981ff0b4376a5c667fe6d315013c8283660bb3c175",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-8f476c4c99813d57cbe6eca4727388ad.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-8f476c4c99813d57cbe6eca4727388ad.woff2",
+      "sha256": "018d866b5eef3c096a75a56f53df14e4f3ed2b69fc546178b61095736a0cf92e",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-903bb6865f3452e2fda42e3a25547bc5.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-903bb6865f3452e2fda42e3a25547bc5.woff2",
+      "sha256": "4f9d77b306f63f69dc23f187858c688f20590a582f4d614f8934b8fcb31cc01b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-91ddb2969bf2d31ba02ad82998d1314c.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-91ddb2969bf2d31ba02ad82998d1314c.woff2",
+      "sha256": "b1c7f6ba934a56bb9ef3c85602de346d594654798004ebfed86cb68fdec23a9f",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-938d90c10ff8c20386af7f242c05d6b0.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-938d90c10ff8c20386af7f242c05d6b0.woff2",
+      "sha256": "3d4cb06a72e43dcee4114ca345cfbb93c3a037cc27164cad3ecd979b0affc62c",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-93fc8f28a33234bcadf1527cafabd502.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-93fc8f28a33234bcadf1527cafabd502.woff2",
+      "sha256": "950ff7a9d636ca4b7684833ff898ca7b4c3d21072c322dd6ca482825aaf6f06d",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-9544732d2e62d1a429674f8ee41b5d3a.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-9544732d2e62d1a429674f8ee41b5d3a.woff2",
+      "sha256": "b67f74ffa8e1b8ea3b4617c3fa4c68408ec54e34cc532ec71031adc8b15c3343",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-9592bfc861f07bcb8d75c196b370e548.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-9592bfc861f07bcb8d75c196b370e548.woff2",
+      "sha256": "aae1aaab500a71b28d1ec96380b49ccaf7550d06b57db71e75737d17715f5261",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-968cffdc8ee679da094e77ebf50f58ef.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-968cffdc8ee679da094e77ebf50f58ef.woff2",
+      "sha256": "7af27211f5491341d85b051445a7ddbc9e28bec438b8124a18783708fef68667",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-982b630266d87db93d2539affb1275c6.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-982b630266d87db93d2539affb1275c6.woff2",
+      "sha256": "64ffc06d05e0eb263f161fc3ab45747bc09c916c92195450600576b0867a43cf",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-98f2ad84457de7f3740d9920b8fa8667.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-98f2ad84457de7f3740d9920b8fa8667.woff2",
+      "sha256": "20e0422c76332e759d6daabb96bfa9ccdc02be80b17e9928e3873683ae5b9995",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-99a16ef6a64934d5781933dbd9c46b2e.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-99a16ef6a64934d5781933dbd9c46b2e.woff2",
+      "sha256": "8bdc8f9731f8730a61043729f403e06e6b9bcfed2fb65e71f7fc421ae51b37b7",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-9cfb2a77a4e45025105ad29a1748b90d.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-9cfb2a77a4e45025105ad29a1748b90d.woff2",
+      "sha256": "8a83a1c27c1dc42db2653f37bb39fb95e3bb8180e99ea372766366c995248cee",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-9d81066dd2b337c938df6e90380a00dc.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-9d81066dd2b337c938df6e90380a00dc.woff2",
+      "sha256": "3e7444c5704402da829c61e1cdeee82c1867939590d9b25290793c58de548867",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-a0ca5df4258213d7fc9fce80f65ce760.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-a0ca5df4258213d7fc9fce80f65ce760.woff2",
+      "sha256": "4577ce8d2f2161ddcbb02f1154a9899bc55a77d3a715a3650261c56839153ee6",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-a1f916d6039285c4ffb900cd654e418f.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-a1f916d6039285c4ffb900cd654e418f.woff2",
+      "sha256": "355bbd7b9ccfe3501325f51a8b14fcbac0a784b72b5629f7e54d28ab00060ea9",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-a7accba310e821da5505f71c03b76bdb.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-a7accba310e821da5505f71c03b76bdb.woff2",
+      "sha256": "a630539dbb8b53eeef26d3c14c65e8aa65056e6ee70ed55d02bad8c6e2cc34b1",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-aa0d470430e6391eca720c7cfa44446f.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-aa0d470430e6391eca720c7cfa44446f.woff2",
+      "sha256": "9e7d4e67d3026e623581bbb8ffb9767e5cc8ae4208ea1ad9589e1c877a396ae0",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-aa5c9ca6cf4fba00433b7aa3fa10671a.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-aa5c9ca6cf4fba00433b7aa3fa10671a.woff2",
+      "sha256": "a612a4deee08c188d304a75acfaa1a5f606ec0e959ee36572585a21d63a05767",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-ac9ceb44437becc3e9c4dbfebab7fc2d.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-ac9ceb44437becc3e9c4dbfebab7fc2d.woff2",
+      "sha256": "88cdb98b8b47719cb34de6d927db93102845979729309ed7c9d81c2eca267d18",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-b5c1596551c256e0e9cf02028595b092.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-b5c1596551c256e0e9cf02028595b092.woff2",
+      "sha256": "53ddc8aec903cc6923e7bea4290f8c22748d8a9d3fef9310c8db45144b8602f5",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-b6d128682ee29e471486354d486a1b90.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-b6d128682ee29e471486354d486a1b90.woff2",
+      "sha256": "6fec9175d81ae947476b6e3d23d8a952b3f6f2abf3a236a16d3b2030aec8ee2f",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-b7d203b051eff504ff59ddca7576b6a9.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-b7d203b051eff504ff59ddca7576b6a9.woff2",
+      "sha256": "012348fc81bad86733c10d93edc49b31fa98d161162a7b9c7cbe2d02f184e684",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-bafff7a14c27403dcc6cf1432e8ea836.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-bafff7a14c27403dcc6cf1432e8ea836.woff2",
+      "sha256": "16a0b6a3f5462fc87a5043bb89dfaeab6070f9b15bf7bb33d74c6f1f0e945d7e",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-be549ab72f0719d606a5c01e2c0219b6.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-be549ab72f0719d606a5c01e2c0219b6.woff2",
+      "sha256": "51f88e333f2a5b2ed3b6670c7b7ff122d16e6b0a09d0297ae4dec70de721bcf3",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-c16ed9740b85badf16e86ea782a3062f.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-c16ed9740b85badf16e86ea782a3062f.woff2",
+      "sha256": "2650a650f03c1d5736cc0f1d774f778639d4df2eee805766ec69410108996344",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-c40533fdf4cc57177b12803598af7e59.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-c40533fdf4cc57177b12803598af7e59.woff2",
+      "sha256": "bf57ac6c74823d2193e4fd637e0fef9f3cf65867dc573bf287cab541eee2862e",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-c4a687ac4f0c2766eefc9f77ed99cddf.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-c4a687ac4f0c2766eefc9f77ed99cddf.woff2",
+      "sha256": "fbd978baf163d2cf637804b525e7df206e0657d217d3d4339aa204ec584460a0",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-cbaaefaaf326668277aa24dfa93c4d28.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-cbaaefaaf326668277aa24dfa93c4d28.woff2",
+      "sha256": "d912c56af1eb36e3cf58ee3fd05a54cfaa2474d721bf6ebbeafde0163c10d6b3",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-cd145ce4a0ea18469358df53c207bc1b.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-cd145ce4a0ea18469358df53c207bc1b.woff2",
+      "sha256": "3ef057732d62da9572e373f78d282b218e0f5cb8e003d275adaef15abd2d2cbf",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-cdbce89e82cc1ab53a2decbf5819278f.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-cdbce89e82cc1ab53a2decbf5819278f.woff2",
+      "sha256": "fc2ac910be82739b996e39063360efcccc5b82f4c99a048d8655885afc3ef933",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-ce4884f96f11589608b76b726a755803.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-ce4884f96f11589608b76b726a755803.woff2",
+      "sha256": "ea1d4e3f3fa68c9193a72d5df249986350e892091e3edac9025baf7e1759cdee",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-cf2cc71752631e579e35b0e423bf2638.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-cf2cc71752631e579e35b0e423bf2638.woff2",
+      "sha256": "ce5a8058ed21535db620e89a942f8d4fe33968cbb4557c26c4521c536d5e8c66",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-cf6ff4e0f491ca0cf3038187a997b9b4.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-cf6ff4e0f491ca0cf3038187a997b9b4.woff2",
+      "sha256": "996fd1d3fe4f0783b30ffec0912ea858cadf71a077eef41bcbb6f488aa1853ed",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-cfb211578629b7e8153b37240de6a9d5.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-cfb211578629b7e8153b37240de6a9d5.woff2",
+      "sha256": "d07bdf1bc149ae52b05fff010bf5a5c97da67d7bd612cd7975939102446da207",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-d2666cbed13462c5dc36fa2f15c202ca.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-d2666cbed13462c5dc36fa2f15c202ca.woff2",
+      "sha256": "6d157af83341041b1110824b12bcad95a1267c6088aadb7cfebc1fee77c81a27",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-d3716376641d615e2995605b29bca7b6.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-d3716376641d615e2995605b29bca7b6.woff2",
+      "sha256": "9b9fa9f96d1ed9160912efab73c4883324225fe1096e6aa6c6f5a534fcac292b",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-dac48066b5883d8b4551fc584f0c2a3e.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-dac48066b5883d8b4551fc584f0c2a3e.woff2",
+      "sha256": "50fd052c2e0b0ebf8f304eae64965486d1721da85fbbce115683055f05785bf0",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-dbea1af6dcd9860be40c3d18254338f5.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-dbea1af6dcd9860be40c3d18254338f5.woff2",
+      "sha256": "4bb0a8345e803f659aca813aadca25703c16bfddf5d89b82ddcec2a50e338471",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-e11567fd2accf9957cd0d3c2be937d87.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-e11567fd2accf9957cd0d3c2be937d87.woff2",
+      "sha256": "dc6a09381a42ce3aa802d029bc61ed01b4302f0303a1defa8234f130dafa5428",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-e2ead7ea7da0437f085f42ffc05f8d13.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-e2ead7ea7da0437f085f42ffc05f8d13.woff2",
+      "sha256": "b4648f5ae511c1d0d4b2aa75a72a547e8436aaa5f1ca15c042e722a9fa8c77f4",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-e5f453bb04da18eed01675eeebd88bf8.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-e5f453bb04da18eed01675eeebd88bf8.woff2",
+      "sha256": "ab6c969a6b7c481d03f26f68e77eec932b55232608c9b86d710c48f5c200f259",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-e656f091b9dc4709722c9f4b84d3c797.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-e656f091b9dc4709722c9f4b84d3c797.woff2",
+      "sha256": "b90cfb35e64c7f9f5b7e1fb48d0c396c44f757349e5669e64a25d98806d642fc",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-ec181b795ac1fb5a50d700b6e996d745.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-ec181b795ac1fb5a50d700b6e996d745.woff2",
+      "sha256": "6b18e2adafaad34cf0544c53915d65af94806ab621f5de6a60f718ef60c9cb1e",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-ee8bae97908d5147b423f77ad0d3c1bb.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-ee8bae97908d5147b423f77ad0d3c1bb.woff2",
+      "sha256": "6ccb9581b563074b1e101d2f5ed1efe5c1c53e2406f23139543a139f81a4ae5f",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-f0f13b5c60e0af5553bd359f5513be1b.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-f0f13b5c60e0af5553bd359f5513be1b.woff2",
+      "sha256": "75eac42c2d875a86029c0a684b728abb0dc8baa56e503aaaacb1c457f0a01aa6",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-f2b54d4e7be0eaefe1c2c56836fa5368.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-f2b54d4e7be0eaefe1c2c56836fa5368.woff2",
+      "sha256": "da1a8fde33ea6a56d70b5c87b1a4030c3fe663772effcbe45019fde0b336d3dc",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-f6032fc06eb20480f096199713f70885.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-f6032fc06eb20480f096199713f70885.woff2",
+      "sha256": "937b4d5222bb42c0e190a3f40a1aa9f984edcaa9e8d275e9d4bf1d88ef74754c",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "fonts/Xiaolai/Xiaolai-Regular-f8ee5d36068a42b51d0e4a1116cfcec1.woff2",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/fonts/Xiaolai/Xiaolai-Regular-f8ee5d36068a42b51d0e4a1116cfcec1.woff2",
+      "sha256": "ae083037bfb691cf96205e109a287255f87a45a90848fe2a63cb0b3e7af3e904",
+      "mediaType": "font/woff2"
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/index.html",
+      "sha256": "ada1cbdfc4a6fb556ccc89a56b94a971e425dd6ef84f44869c9584790f8f91ce",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/manifest.webmanifest",
+      "sha256": "2ca115464300590581e2076c728be742453d507dfd98d7e2a295c453f176d0b6",
+      "mediaType": "application/manifest+json"
+    },
+    {
+      "path": "maskable_icon_x192.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/maskable_icon_x192.png",
+      "sha256": "99764ec9f4c7aaa55f52226a6c95278a9aa57eba4d57ffcfe9aa9efb8ee45386",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "maskable_icon_x512.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/maskable_icon_x512.png",
+      "sha256": "40f955dbeb4125982753cf96be436b79a19741ecfe2e774bef2d613c4e38d068",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "og-image-3.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/og-image-3.png",
+      "sha256": "69af97661284dbb958a89316879c4d50d44bb7b29b3620488c77922832ecdfba",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "robots.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/robots.txt",
+      "sha256": "614bd6cad2a977077be52d1d85ed63524802c429e448456f385ad4f560f399ef",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "screenshots/collaboration.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/screenshots/collaboration.png",
+      "sha256": "b3d4598caf101534652d0a163badf8f61fd7c1454c279d62de309b0b42fea67c",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "screenshots/export.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/screenshots/export.png",
+      "sha256": "257261408b7ead51d4e1fb6936741d217efccb31ad2644cc819fff3d4b48b007",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "screenshots/illustration.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/screenshots/illustration.png",
+      "sha256": "4d42209a917052085f78728b3adae190781c20fe9aed4650c7b6b4302d2970cd",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "screenshots/shapes.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/screenshots/shapes.png",
+      "sha256": "b5704620742ec5c037484ed1dd64554205df2bffe874ad8d367bed02208b8ea1",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "screenshots/virtual-whiteboard.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/screenshots/virtual-whiteboard.png",
+      "sha256": "9f8bad49264ff35e8843a902042e7104c76c36aff9808cbdd7b9768731e23477",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "screenshots/wireframe.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/screenshots/wireframe.png",
+      "sha256": "e412375342d9e4a0056e102ae4e7c028f6e6a380058e5730be382109b1dc5dcb",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "service-worker.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/service-worker.js",
+      "sha256": "6b7ade18de7f438e4a901d5e65b8adcaf89cf1d41d7ced3fd6cc6ebbb9d11319",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "sidebar-comments-promo-dark.jpg",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/sidebar-comments-promo-dark.jpg",
+      "sha256": "137157bf4950f24f367b3c2a749a4896c19b959eeb509ab22bc8b78af6f38f80",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "path": "sidebar-comments-promo-light.jpg",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/sidebar-comments-promo-light.jpg",
+      "sha256": "d027c82fef91c9cd124ef1b3ebb7c5f15a4038d3aebc5d019d29b88d9097083b",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "path": "sidebar-presentation-promo-dark.jpg",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/sidebar-presentation-promo-dark.jpg",
+      "sha256": "0fecbd49dd7e2b59c671e9d4ac4f4dbdee7539031afe27f577e8e4e183449803",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "path": "sidebar-presentation-promo-light.jpg",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/sidebar-presentation-promo-light.jpg",
+      "sha256": "fdbd3ea9f56e31905ad01e177ddbaa6ee357d7201843c0069b75ff153cbe4c85",
+      "mediaType": "image/jpeg"
+    },
+    {
+      "path": "sitemap.xml",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/sitemap.xml",
+      "sha256": "c26ac03466f7037a3b86062a54d7b6d6ac97d514b6a468132ae592f187712eca",
+      "mediaType": "application/xml"
+    },
+    {
+      "path": "sw.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/sw.js",
+      "sha256": "728221dcbad99fe198ea1452c03e20f716acfcb0768f1fafc103db9d04a17750",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "workbox-2982ea3e.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/excalidraw/706a343a88a8f95576a3fd699ddb03c1e3c6cc9c/deploy/takoform-edge-v1/artifacts/assets/workbox-2982ea3e.js",
+      "sha256": "9980aeafa3149165c449a0b35ec5d70f98097390525337a904059dd5a1dd69c9",
+      "mediaType": "application/javascript"
+    }
+  ]
+}
